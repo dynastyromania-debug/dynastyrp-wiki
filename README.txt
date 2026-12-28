@@ -1,4 +1,1 @@
-DynastyRP Wiki - fișiere reparate pentru GitHub Pages
-În GitHub repository dynastyrp-wiki, încarcă toate fișierele din acest ZIP în directorul principal (root), suprascriind fișierele existente.
-Include index.html, paginile de regulament, CSS/JS și dynastyrp-logo.webp.
-Setarea GitHub Pages: branch main, folder /(root).
+DynastyRP Wiki – fix final. Încarcă aceste fișiere direct în rădăcina repository-ului GitHub (Add file > Upload files), apoi Commit changes. Logo-ul este încorporat în HTML, nu mai depinde de fișier separat. Linkurile folosesc mafi.html pentru compatibilitate cu repository-ul actual. Înlocuiește fișierele index.html, general.html, rp.html, mafi.html, legale.html, sanctiuni.html, support.html, style.css, page.css și script.js.
