@@ -1,0 +1,1 @@
+Dezarhivează. În GitHub apasă Add file → Upload files. Încarcă toate fișierele HTML direct în root-ul repository-ului (nu într-un folder). Păstrează dynastyrp-logo.webp existent. Commit changes și așteaptă GitHub Pages. Regulile sunt modele de aprobat de staff.
