@@ -1,0 +1,4 @@
+const menu=document.getElementById('menuToggle');const side=document.querySelector('.sidebar');if(menu)menu.addEventListener('click',()=>side.classList.toggle('open'));
+const search=document.getElementById('search');if(search)search.addEventListener('input',()=>{const q=search.value.toLowerCase().trim();document.querySelectorAll('.wiki-card').forEach(c=>{c.style.display=(!q||c.dataset.search.includes(q)||c.innerText.toLowerCase().includes(q))?'flex':'none'});});
+/* Înlocuiește # cu invitația Discord reală a serverului. */
+const DISCORD_URL='#';['discordSide','discordHero'].forEach(id=>{const el=document.getElementById(id);if(el){el.href=DISCORD_URL;el.addEventListener('click',e=>{if(DISCORD_URL==='#'){e.preventDefault();alert('Adaugă linkul de invitație Discord în script.js, la DISCORD_URL.')}})}});
