@@ -1,0 +1,1 @@
+Încarcă toate fișierele HTML direct în root-ul repository-ului. Păstrează dynastyrp-logo.webp deja existent în repository. CSS-ul este inclus în fiecare HTML. Discord: https://discord.gg/mgy7scxUu
